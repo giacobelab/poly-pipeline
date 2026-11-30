@@ -72,7 +72,7 @@
     "polylinux-networking": {
       "title": "PolyLinux Networking",
       "repo": "giacobe/polylinux-networking",
-      "ref": "4262596e92f53e3c9ffec07415ebe45a7e5dd9b0",
+      "ref": "a35612f931fc0018a083206ac232384f013ea2aa",
       "subdir": "payload",
       "baseline": "networking",
       "boot_test": "generic",
